@@ -1,0 +1,46 @@
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #282c34;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        #container {
+            text-align: center;
+            background-color: #3a3f47;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        #date, #time, #timeZone {
+            margin: 10px 0;
+        }
+
+        #date {
+            font-size: 24px;
+        }
+
+        #time {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        #timeZone {
+            font-size: 20px;
+            color: #61dafb;
+        }
+      
+        #year, #month, #day {
+            font-size: 24px;
+        }
